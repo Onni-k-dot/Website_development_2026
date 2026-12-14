@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yhteystiedot</title>
+    <meta name="description" content="Ota yhteyttä treeniohjelmasivuston tekijöihin">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ylapalkki">
+    <div class="sisalto">
+        <a class="logo" href="index.html">Treeniohjelmat</a>
+        <nav aria-label="Päävalikko">
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Avaa valikko">
+            <label for="nav-toggle" class="nav-icon" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="valikko"><li><a href="index.html">Etusivu</a></li><li><a href="treeniohjelmat.html">Treeniohjelmat</a></li><li><a href="yhteystiedot.html" aria-current="page">Yhteystiedot</a></li></ul>
+        </nav>
+    </div>
+</header>
+<main>
+
+    <section class="hero">
+        <div class="sisalto">
+            <h1>Yhteystiedot</h1>
+            <p>Kysy treeniohjelmista tai anna palautetta sivuston laadusta.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="sisältö kaksi">
+            <div>
+                <h2>Ota yhteyttä</h2>
+                <p><strong>Sähköposti:</strong> <a href="mailto:treeniohjelmat@gmail.com">treeniohjelmat@gmail.com</a></p>
+                <p><strong>Vastausaika:</strong> noin 2–3 päivää.</p>
+                <p>Laita omat yhteystiedot ennen palautusta.</p>
+            </div>
+            <form action="#" method="post">
+                <label>Nimi<input type="text" name="nimi" required></label>
+                <label>Sähköposti<input type="email" name="sahkoposti" required></label>
+                <label>Taso
+                    <select name="taso"><option>Aloittelija</option><option>Keskitaso</option><option>Edistynyt</option></select>
+                </label>
+                <fieldset>
+                    <legend>Aihe</legend>
+                    <label><input type="radio" name="aihe" value="kysymys" checked> Kysymys</label>
+                    <label><input type="radio" name="aihe" value="palaute"> Palaute</label>
+                </fieldset>
+                <label>Viesti<textarea name="viesti" rows="5"></textarea></label>
+                <button class="nappi" type="submit">Lähetä</button>
+            </form>
+        </div>
+    </section>
+</main>
+<footer>
+    <div class="sisältö">
+        <p>Treeniohjelmat minun tekemiä.</p>
+        <p><a href="index.html">Etusivu</a> · <a href="treeniohjelmat.html">Treeniohjelmat</a> · <a href="yhteystiedot.html">Yhteystiedot</a></p>
+    </div>
+</footer>
+</body>
+</html>

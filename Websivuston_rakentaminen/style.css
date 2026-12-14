@@ -1,0 +1,274 @@
+/* Treeniohjelmat - yksinkertainen tyylitiedosto */
+
+/* Koko sivu */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f2f2f2;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+a {
+    color: #1a4d80;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Sisältö pysyy keskellä */
+.sisältö {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 40px 0;
+}
+
+/* Yläpalkki ja valikko */
+.ylapalkki {
+    background-color: #222;
+    padding: 15px 0;
+}
+
+.ylapalkki .sisalto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.valikko {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+}
+
+.valikko a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+}
+
+.valikko a:hover {
+    background-color: #555;
+}
+
+.valikko a[aria-current="page"] {
+    background-color: #f5c518;
+    color: #222;
+}
+
+/* Hampurilaisvalikon osat piilotetaan, koska valikko näkyy aina */
+.nav-toggle,
+.nav-icon {
+    display: none;
+}
+
+/* Hero-osio */
+.hero {
+    background-color: #1a4d80;
+    color: white;
+    padding: 60px 0;
+}
+
+.nappi {
+    display: inline-block;
+    background-color: #f5c518;
+    color: #222;
+    padding: 12px 24px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.nappi:hover {
+    background-color: #ffd84d;
+}
+
+/* Ohjelmalinkit etusivulla */
+.ohjelmat ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.ohjelmat li {
+    flex: 1;
+}
+
+.ohjelmat li a {
+    display: block;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 25px;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    color: #222;
+}
+
+.ohjelmat li a:hover {
+    background-color: #f5c518;
+}
+
+/* Treeniohjelmat-sivu */
+.taso {
+    border-top: 1px solid #ccc;
+}
+
+.merkki {
+    background-color: #f5c518;
+    padding: 3px 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.osiokuva {
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+.huom {
+    background-color: white;
+    border-left: 5px solid #f5c518;
+    padding: 15px;
+}
+
+/* Taulukot */
+.kaari {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin: 15px 0;
+}
+
+caption {
+    background-color: #222;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-weight: bold;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ccc;
+}
+
+th {
+    background-color: #ddd;
+}
+
+/* Yhteystiedot-sivu */
+.kaksi {
+    display: flex;
+    gap: 40px;
+}
+
+.kaksi > * {
+    flex: 1;
+}
+
+form {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #999;
+    margin-top: 4px;
+}
+
+fieldset label {
+    font-weight: normal;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Alapalkki */
+footer {
+    background-color: #222;
+    color: #ccc;
+    padding: 25px 0;
+    font-size: 15px;
+}
+
+footer a {
+    color: #f5c518;
+}
+
+/* Mobiili: alle 700 px leveillä näytöillä asettelu menee allekkain */
+@media (max-width: 700px) {
+    .ylapalkki .sisalto {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .valikko {
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+    }
+
+    .ohjelmat ul,
+    .kaksi {
+        flex-direction: column;
+    }
+}
+
+.nappi {
+    display: inline-block;
+    background-color: #12110d;
+    color: #ffffff;
+    padding: 12px 24px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+}
